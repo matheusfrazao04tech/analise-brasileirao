@@ -18,33 +18,11 @@ O notebook carrega o arquivo direto do GitHub, então não é preciso baixar nad
 
 ## Principais resultados
 
-- [Mandante:     49.6,
-Empate:       26.4,
-Visitante:    24.0]
-- [2003:    2.89,
-2004:    2.78,
-2005:   3.13,
-2006:    2.71,
-2007:    2.76,
-2008:    2.72,
-2009:    2.88,
-2010:    2.57,
-2011:    2.68,
-2012:    2.47,
-2013:    2.46,
-2014:    2.26,
-2015:    2.36,
-2016:    2.41,
-2017:    2.43,
-2018:    2.18,
-2019:    2.31,
-2020:    2.44,
-2021:    2.30,
-2022:    2.38,
-2023:    2.49,
-2024:    2.44, Média de gols por ano]
-- [Internacional, Gremio, Palmeiras, são Paulo, Santos, Atletico PR, Atletico Mg, Flamengo, Corinthians, cruzeiros, se mostraram como os melhores mandantes!]
+**Vantagem de jogar em casa.** O mandante venceu **49,6%** das partidas, contra **24,0%** do visitante e **26,4%** de empates.
 
+**Média de gols por ano.** O torneio apresentou uma queda clara desde o início dos pontos corridos — saiu do pico de **3,13 gols/jogo (2005)** para patamares abaixo de 2,50 na última década (mínima de **2,18 em 2018**, chegando a **2,44 em 2024**).
+
+**Melhores mandantes.** Entre os clubes com melhor aproveitamento em casa no período estão **Internacional, Grêmio, Palmeiras, São Paulo, Santos, Athletico-PR, Atlético-MG, Flamengo, Corinthians e Cruzeiro**.
 ## Limitações
 
 - As colunas de formação e técnico têm muitos valores vazios nos anos mais antigos, por isso não foram usadas
