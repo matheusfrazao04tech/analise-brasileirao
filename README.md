@@ -23,6 +23,9 @@ O notebook carrega o arquivo direto do GitHub, então não é preciso baixar nad
 
 **Média de gols por ano.** O torneio apresentou uma queda clara desde o início dos pontos corridos — saiu do pico de **3,13 gols/jogo (2005)** para patamares abaixo de 2,50 na última década (mínima de **2,18 em 2018**, chegando a **2,44 em 2024**).
 
+![Resultados das partidas](images/brasileirao_resultados.png)
+![Média de gols por ano](images/brasileirao_gols_por_ano.png)
+
 **Melhores mandantes.** Entre os clubes com melhor aproveitamento em casa no período estão **Internacional, Grêmio, Palmeiras, São Paulo, Santos, Athletico-PR, Atlético-MG, Flamengo, Corinthians e Cruzeiro**.
 ## Limitações
 
