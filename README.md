@@ -1,4 +1,5 @@
 # Análise do Campeonato Brasileiro (2003-2024)
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/matheusfrazao04tech/analise-brasileirao/blob/main/analise_brasileirao.ipynb)
 
 Análise exploratória dos resultados do Brasileirão Série A com Python e Pandas.
 
